@@ -76,10 +76,10 @@ const DATA = [
  tips:["Mitad del examen es de la especialidad: prioriza el temario específico.","Entre resultados y entrevista hay menos de una semana: prepara la entrevista antes."],
  src:[["Portal Unisanitas","https://www.unisanitas.edu.co/"],["Resumen convocatoria","https://cursofuturosresidentes.com/blog/convocatoria-especialidades-medica-unisanitas"]]},
 
-{id:"rosario",portal:"https://urosario.edu.co/escuela-de-medicina-y-ciencias-de-la-salud/posgrados/especializaciones-medico-quirurgicas",name:"Universidad del Rosario",city:"Bogotá",type:"Privada",cycle:"Ingreso 2027‑1",cost:"Ver portal Kairos",
+{id:"rosario",portal:"https://urosario.edu.co/escuela-de-medicina-y-ciencias-de-la-salud/posgrados/especializaciones-medico-quirurgicas",name:"Universidad del Rosario",city:"Bogotá",type:"Privada",cycle:"Ingreso 2027‑2 (abierta)",cost:"Ver portal Kairos",
  specs:["Anestesiología","Cirugía General","Genética Médica","Ginecología y Obstetricia","Medicina Crítica y Cuidado Intensivo","Medicina de Urgencias","Medicina Familiar","Medicina Interna","Neurología","Oftalmología","Ortopedia y Traumatología","Otorrinolaringología","Pediatría","Psiquiatría","Radiología","Urología"],
- insc:"2026-08-24",final:"2026-10-22",
- tl:[["2026-08-24","Cierre de inscripciones"],["2026-09-05","Examen de preselección (Quinta Mutis) y cierre de documentos"],["2026-09-15","Citados a entrevista"],["2026-09-18","Prueba psicotécnica","2026-10-03"],["2026-10-05","Entrevistas con jefes de departamento","2026-10-19"],["2026-10-22","Admitidos por correo 5:00 p.m."],["2026-10-29","Plazo para confirmar el cupo"],["2026-11-25","Expedición de recibos de pago"],["2026-12-14","Fecha límite de pago ordinario"],["2026-12-17","Fecha límite de pago extraordinario"],["2027-01-13","Inicio de clases"]],
+ insc:"2027-03-01",final:null,next:"La Escuela de Medicina anuncia el proceso 2027‑2 con inscripciones abiertas hasta el 1 de marzo de 2027. Aún no publica programas, examen ni admitidos de 2027‑2: los programas, el examen y las fechas anteriores de esta tarjeta son del proceso 2027‑1.",
+ tl:[["2026-08-24","Cierre de inscripciones"],["2026-09-05","Examen de preselección (Quinta Mutis) y cierre de documentos"],["2026-09-15","Citados a entrevista"],["2026-09-18","Prueba psicotécnica","2026-10-03"],["2026-10-05","Entrevistas con jefes de departamento","2026-10-19"],["2026-10-22","Admitidos por correo 5:00 p.m."],["2026-10-29","Plazo para confirmar el cupo"],["2026-11-25","Expedición de recibos de pago"],["2026-12-14","Fecha límite de pago ordinario"],["2026-12-17","Fecha límite de pago extraordinario"],["2027-01-13","Inicio de clases"],["2027-03-01","Cierre de inscripciones 2027‑2"]],
  exam:"Examen de preselección presencial en jornada única para todos los programas.",
  weights:null,weightNote:"Examen preselecciona; luego prueba psicotécnica y entrevista definen la admisión.",
  req:["Cédula al 150%","Acta o diploma y notas de pregrado","Tarjeta profesional o certificado de inscripción en RETHUS"],
@@ -101,7 +101,7 @@ const DATA = [
  cupos:{"Medicina Interna":12,"Ginecología y Obstetricia":10,"Pediatría":10,"Anestesiología":6,"Cirugía General":5,"Ortopedia y Traumatología":5,"Psiquiatría":4,"Urología":4,"Dermatología":3,"Medicina Física y Rehabilitación":3,"Neurología":3,"Oftalmología":3,"Otorrinolaringología":3,"Radiología":3,"Cirugía Plástica":2,"Neurocirugía":2,"Neurología Pediátrica":2,"Patología":2,"Cirugía Pediátrica":1},
  insc:"2026-08-28",final:"2026-10-30",
  next:"Hace además una convocatoria extraordinaria a mitad de año (2026: junio).",
- tl:[["2026-08-28","Cierre de inscripciones, pago y documentos"],["2026-09-13","Examen presencial en Bogotá"],["2026-09-25","Preseleccionados"],["2026-09-30","Prueba psicotécnica virtual"],["2026-10-01","Evaluación en servicios y entrevistas","2026-10-13"],["2026-10-30","Publicación de seleccionados"],["2026-10-31","Cargue de documentos de matrícula y descuentos","2026-11-04"],["2027-02-01","Inicio de clases"]],
+ tl:[["2026-08-28","Cierre de inscripciones, pago y documentos"],["2026-09-13","Examen presencial en Bogotá"],["2026-09-25","Preseleccionados"],["2026-09-30","Prueba psicotécnica virtual"],["2026-10-01","Evaluación en servicios y entrevistas","2026-10-13"],["2026-10-30","Publicación de seleccionados"],["2026-10-31","Cargue de documentos de matrícula y descuentos","2026-11-04"],["2026-11-12","Generación de recibos de matrícula","2026-11-23"],["2026-12-15","Fecha límite de pago de matrícula"],["2027-02-01","Inicio de clases"]],
  exam:"Incluye ciencias básicas (bioquímica, fisiología, microbiología) además de clínica.",
  weights:[["Examen",60],["Entrevista",15],["Rotación",15],["Hoja de vida",10]],weightNote:"Ponderación según convocatorias anteriores.",
  req:["Título de médico y SSO cumplido, acreditados ANTES del examen","Título extranjero convalidado","Diploma y soporte de SSO cargados al inscribirse"],
@@ -211,7 +211,7 @@ const DATA = [
 
 {id:"javecali",portal:"https://www.javerianacali.edu.co/programas/especializaciones/fcs",name:"Pontificia Universidad Javeriana (Cali)",city:"Cali",type:"Privada",cycle:"Ingreso 2027‑1",cost:"$719.000",
  specs:["Medicina Familiar","Medicina de Urgencias","Ortopedia y Traumatología","Oftalmología","Cirugía Pediátrica"],
- oferta:["Anestesiología","Cirugía General","Cirugía Pediátrica","Cirugía de Mano","Cirugía Oncológica","Medicina de Urgencias","Medicina Familiar","Medicina Forense","Oftalmología","Ortopedia y Traumatología"],
+ oferta:["Anestesiología","Cirugía General","Cirugía Pediátrica","Cirugía de Mano","Cirugía Oncológica","Geriatría","Medicina de Urgencias","Medicina Familiar","Medicina Forense","Oftalmología","Ortopedia y Traumatología"],
  insc:"2026-11-11",final:"2026-11-27",
  next:"Anestesiología y Cirugía de Mano abren para 2027‑2 (cierre tentativo 2 de junio de 2027).",
  tl:[["2026-11-11","Cierre de inscripciones"],["2026-11-21","Examen presencial"],["2026-11-24","Ortopedia: entrevistas y pruebas prácticas"],["2026-11-27","Admitidos"],["2027-01-13","Fecha límite de pago"],["2027-01-25","Inicio de clases"]],
@@ -279,7 +279,7 @@ const DATA = [
 {id:"uninorte",portal:"https://www.uninorte.edu.co/web/admisiones-postgrado/especializaciones",name:"Universidad del Norte",city:"Barranquilla",type:"Privada",cycle:"Convocatoria 2027",cost:"Inscripción $550.000 (proceso 2026; ver portal)",
  specs:["Dermatología","Medicina Familiar","Medicina Interna","Oftalmología","Pediatría","Psiquiatría","Radiología"],
  insc:"2027-02-26",final:"2027-04-07",
- next:"Fechas tomadas de la página oficial de Pediatría (apertura 1 de diciembre de 2026; la página la rotula como viernes, pero ese día es martes). La página de Medicina Familiar, de donde salía antes el calendario, ahora muestra todas las fechas «Por definir»; confirma la de tu programa.",
+ next:"Calendario publicado en las páginas de los programas (Medicina Familiar volvió a mostrarlo completo). La apertura del 1 de diciembre de 2026 aparece rotulada como viernes, pero ese día es martes; confirma la de tu programa.",
  tl:[["2026-12-01","Abren inscripciones (Pediatría)"],["2027-02-26","Cierre de inscripciones"],["2027-02-27","Subsanación de documentos","2027-03-03"],["2027-04-03","Examen de admisión y listado de preseleccionados"],["2027-04-05","Pruebas psicotécnica e idiomas"],["2027-04-06","Entrevistas","2027-04-07"],["2027-04-07","Decisión de admisión"],["2027-06-28","Inducción","2027-06-30"],["2027-07-01","Inicio de clases"]],
  exam:"Examen presencial de conocimientos médicos generales, pruebas psicotécnicas, inglés con el Oxford Online Placement Test y entrevista.",
  weights:null,weightNote:"Pasan a las demás pruebas los mejores puntajes del examen. Posgrados y publicaciones suman puntos.",
@@ -298,15 +298,15 @@ const DATA = [
  src:[["Posgrados Unisinú Cartagena","https://unisinucartagena.edu.co/en/posgrados/"],["Cirugía Plástica Unisinú","https://unisinucartagena.edu.co/en/especializacion-cirugia-plastica-estetica-y-reconstructiva-snies-103321/"]]},
 
 {id:"sinumon",portal:"https://www.unisinu.edu.co/posgrados/",name:"Universidad del Sinú (Montería)",city:"Montería",type:"Privada",cycle:"Convocatorias 2027",cost:"Ver portal",
- specs:["Pediatría","Ginecología y Obstetricia"],
+ specs:["Pediatría","Ginecología y Obstetricia"],cupos:{"Pediatría":4},
  insc:"2026-12-02",final:"2027-01-28",
  next:"Ginecología y Obstetricia (2027‑II): inscripciones del 11 de mayo al 25 de junio de 2027, examen el 8 de julio.",
  tl:[["2026-10-05","Pediatría: abren inscripciones"],["2026-12-02","Pediatría: cierre de inscripciones"],["2026-12-04","Pediatría: plazo de documentos"],["2026-12-10","Pediatría: examen"],["2026-12-11","Pediatría: entrevista"],["2026-12-16","Pediatría: resultados"],["2027-01-28","Pediatría: publicación de admitidos"],["2027-02-01","Pediatría: matrícula","2027-03-19"],["2027-04-01","Pediatría: inicio de clases"],["2027-05-11","Ginecología: inscripciones","2027-06-25"],["2027-07-08","Ginecología: examen"],["2027-07-09","Ginecología: entrevista"],["2027-07-30","Ginecología: publicación de admitidos"],["2027-09-06","Ginecología: inicio de clases"]],
- exam:"Examen y entrevista según calendario; contenido no verificado.",
- weights:null,weightNote:"Ponderación no verificada.",
- req:["Ver requisitos en la página oficial del programa"],
+ exam:"Pediatría: examen de conocimientos en la plataforma institucional Canvas, y entrevista.",
+ weights:[["Examen",20],["Entrevista",30],["Comité de Admisión",50]],weightNote:"Ponderación y cupos publicados para Pediatría (matrícula: $41.873.000 por año). El Comité analiza examen, carta propósito, entrevista y hoja de vida. Ginecología no verificada.",
+ req:["Formulario en línea y comprobante de pago","Diploma, acta de grado y notas del último semestre (egresados Unisinú no las necesitan)","Documento de identidad, registro civil y foto 3x4 fondo blanco","Hoja de vida con soportes, segunda lengua y producción científica","Carta propósito"],
  tips:["Pediatría dura 3 años y Ginecología y Obstetricia 4."],
- src:[["Posgrados Unisinú Montería (calendario 2027)","https://www.unisinu.edu.co/posgrados/"],["Resolución RG‑0263 de 2026","https://www.unisinu.edu.co/wp-content/uploads/RESOLUCION-No.-RG-0263-2026_0001.pdf"]]},
+ src:[["Pediatría Unisinú Montería","https://www.unisinu.edu.co/pediatria/"],["Posgrados Unisinú Montería (calendario 2027)","https://www.unisinu.edu.co/posgrados/"],["Resolución RG‑0263 de 2026","https://www.unisinu.edu.co/wp-content/uploads/RESOLUCION-No.-RG-0263-2026_0001.pdf"]]},
 
 {id:"remington",portal:"https://www.uniremington.edu.co/facultades/facultad-de-ciencias-de-la-salud/proceso-seleccion-convocatoria-externa/",name:"Corporación Universitaria Remington",city:"Medellín",type:"Privada",cycle:"Ingreso 2027‑2",cost:"$337.800",
  specs:["Psiquiatría","Ginecología y Obstetricia","Pediatría","Medicina Familiar"],cupos:{"Psiquiatría":6,"Ginecología y Obstetricia":3,"Pediatría":6,"Medicina Familiar":12},
@@ -373,12 +373,12 @@ const DATA = [
 
 {id:"uninavarra",portal:"https://uninavarra.edu.co/en/estudiantes/calendario-admision/",name:"Fundación Universitaria Navarra",city:"Neiva",type:"Privada",cycle:"Convocatoria 2027‑1 (abierta)",cost:"$201.450",
  specs:["Medicina Familiar","Medicina Interna"],
- insc:null,final:null,tbd:true,next:"Inscripciones permanentes (los acuerdos no fijan cierre; confirma con Admisiones). Medicina Familiar VIII cohorte (Acuerdo 053, 6 cupos): examen 3 nov, admitidos 20 nov, matrícula ordinaria hasta el 30 nov y extraordinaria 1 a 3 dic; inicio 13 ene 2027. Medicina Interna III cohorte (Acuerdo 048, 6 cupos): examen en inglés el 3 dic, admitidos 15 dic, inicio 1 feb 2027. El monto de matrícula no aparece en los acuerdos.",
+ insc:null,final:null,tbd:true,next:"Inscripciones permanentes (los acuerdos no fijan cierre; confirma con Admisiones). Medicina Familiar VIII cohorte (Acuerdo 053, 6 cupos): examen 3 nov, admitidos 20 nov, matrícula ordinaria hasta el 30 nov y extraordinaria 1 a 3 dic; inicio 13 ene 2027. Medicina Interna III cohorte (Acuerdo 048, 6 cupos): examen en inglés el 3 dic, admitidos 15 dic, inicio 1 feb 2027. El monto de matrícula no aparece en los acuerdos. Ya están publicados los admitidos de Medicina Familiar (primera convocatoria) y los preseleccionados de Medicina Interna.",
  tl:[["2026-11-03","Medicina Familiar: examen de admisión"],["2026-11-17","Medicina Familiar: psicotécnica e inglés"],["2026-11-19","Medicina Familiar: entrevista y hoja de vida"],["2026-11-20","Medicina Familiar: publicación de admitidos"],["2026-11-24","Medicina Familiar: matrícula ordinaria","2026-11-30"],["2026-12-03","Medicina Interna: examen de admisión (en inglés)"],["2026-12-07","Medicina Interna: prueba psicotécnica"],["2026-12-09","Medicina Interna: suficiencia en inglés"],["2026-12-10","Medicina Interna: entrevista y hoja de vida","2026-12-12"],["2026-12-15","Medicina Interna: publicación de admitidos"],["2027-01-13","Medicina Familiar: inicio de clases"],["2027-02-01","Medicina Interna: inicio de clases"]],
  exam:"Prueba de conocimientos, prueba psicotécnica y entrevista.",weights:null,weightNote:"",
  req:["Título de médico","Notas de pregrado","Certificados de experiencia en medicina familiar (si aplica)"],
  tips:["Valoran experiencia laboral en atención primaria.","Lee el acuerdo de tu programa: allí está el cronograma completo."],
- src:[["Acuerdo 053 de 2026 (Medicina Familiar VIII cohorte)","https://uninavarra.edu.co/wp-content/uploads/2026/10/Acuerdo-053-Convocatoria-VIII-cohorte-Esp-Medicina-Familiar.pdf"],["Acuerdo 048 de 2026 (Medicina Interna III cohorte)","https://uninavarra.edu.co/wp-content/uploads/2026/09/Acuerdo-048-Convocatoria-III-Cohorte-Esp.-Medicina-Interna.pdf"],["Calendario de admisión Uninavarra","https://uninavarra.edu.co/en/estudiantes/calendario-admision/"]]},
+ src:[["Listados de preseleccionados y admitidos 2027‑1","https://uninavarra.edu.co/en/conoce-el-listado-de-admitidos/"],["Acuerdo 053 de 2026 (Medicina Familiar VIII cohorte)","https://uninavarra.edu.co/wp-content/uploads/2026/10/Acuerdo-053-Convocatoria-VIII-cohorte-Esp-Medicina-Familiar.pdf"],["Acuerdo 048 de 2026 (Medicina Interna III cohorte)","https://uninavarra.edu.co/wp-content/uploads/2026/09/Acuerdo-048-Convocatoria-III-Cohorte-Esp.-Medicina-Interna.pdf"],["Calendario de admisión Uninavarra","https://uninavarra.edu.co/en/estudiantes/calendario-admision/"]]},
 
 {id:"usc",portal:"https://www.usc.edu.co/especializacion-en-medicina-interna/",name:"Universidad Santiago de Cali",city:"Cali",type:"Privada",cycle:"Periodo 2027A",cost:"Ver portal",
  specs:["Medicina Interna"],
@@ -397,10 +397,19 @@ const DATA = [
  weights:[["Examen",40],["Hoja de vida",30],["Entrevista",30]],weightNote:"Cupos no publicados. También ofrece Cuidado Intensivo Pediátrico como segunda especialidad, según demanda.",
  req:["Formulario y recibo de pago","Cédula al 150%, diploma y acta (extranjeros: apostillado y convalidado)","Tarjeta profesional vigente y certificado del Tribunal de Ética Médica","Notas con promedio ponderado final","Hoja de vida institucional con soportes (el internado no cuenta como experiencia)","Certificado de competencia en inglés"],
  tips:["Examen y entrevista van en días seguidos: si no te llaman el 24 de noviembre, no sigues.","Hoja de vida y entrevista pesan 60%: certifica tu experiencia laboral con fechas."],
- src:[["Medicina Interna UDES","https://udes.edu.co/estudia/posgrados/especializaciones/especializacion-en-medicina-interna"],["Especializaciones médico‑quirúrgicas UDES","https://udes.edu.co/estudia/posgrados/especializaciones-medico-quirurgicas/"]]}
+ src:[["Medicina Interna UDES","https://udes.edu.co/estudia/posgrados/especializaciones/especializacion-en-medicina-interna"],["Especializaciones médico‑quirúrgicas UDES","https://udes.edu.co/estudia/posgrados/especializaciones-medico-quirurgicas/"]]},
+
+{id:"uniboyaca",portal:"https://www.uniboyaca.edu.co/es/ciencias-de-la-salud/especialidad-en-medicina-del-deporte-y-de-la-actividad-fisica",name:"Universidad de Boyacá",city:"Tunja",type:"Privada",cycle:"Ingreso 2027‑2",cost:"$244.000",
+ specs:["Medicina del Deporte"],
+ insc:null,final:null,tbd:true,next:"Las inscripciones aún no abren: van del 1 de abril al 31 de mayo de 2027. Examen el 16 de junio y admitidos el 25 de junio.",
+ tl:[["2027-04-01","Inscripciones","2027-05-31"],["2027-06-16","Examen de conocimientos, pruebas psicotécnicas y citados a entrevista"],["2027-06-17","Entrevistas","2027-06-18"],["2027-06-25","Publicación de admitidos"],["2027-08-02","Inicio de actividades"]],
+ exam:"Examen de conocimientos, prueba psicotécnica y entrevista.",weights:null,weightNote:"Cupos y ponderación no publicados. Presencial, 6 semestres; primer semestre $22.000.000.",
+ req:["Título de médico","Documento de identidad y foto fondo blanco","Hoja de vida firmada con soportes","Diploma y acta de grado o tarjeta profesional","Comprobante de pago; archivos de máximo 2 MB"],
+ tips:["El nombre oficial del programa es Medicina del Deporte y la Actividad Física."],
+ src:[["Medicina del Deporte, Universidad de Boyacá","https://www.uniboyaca.edu.co/es/ciencias-de-la-salud/especialidad-en-medicina-del-deporte-y-de-la-actividad-fisica"],["Requisitos de inscripción de posgrado","https://www.uniboyaca.edu.co/es/requisitos-de-inscripcion-postgrado"]]}
 ];
 
-const OTHERS=[["Fundación Universitaria Juan N. Corpas","Bogotá","3 programas"],["Universidad Metropolitana","Barranquilla","6 programas"],["Universidad de Boyacá","Tunja","1 programa"],["Universidad Pedagógica y Tecnológica (UPTC)","Tunja","1 programa"],["Fundación Universitaria Luis G. Páez","—","1 programa"],["Escuela Superior de Oftalmología Instituto Barraquer","Bogotá","Oftalmología"]];
+const OTHERS=[["Fundación Universitaria Juan N. Corpas","Bogotá","3 programas"],["Universidad Metropolitana","Barranquilla","6 programas"],["Universidad Pedagógica y Tecnológica (UPTC)","Tunja","1 programa"],["Fundación Universitaria Luis G. Páez","—","1 programa"],["Escuela Superior de Oftalmología Instituto Barraquer","Bogotá","Oftalmología"]];
 
 const ALIAS={"cirugia plastica":"Cirugía Plástica","plastica":"Cirugía Plástica","orto":"Ortopedia y Traumatología","ortopedia":"Ortopedia y Traumatología","gineco":"Ginecología y Obstetricia","ginecologia":"Ginecología y Obstetricia","uci":"Medicina Crítica y Cuidado Intensivo","intensivo":"Medicina Crítica y Cuidado Intensivo","urgencias":"Medicina de Urgencias","interna":"Medicina Interna","radio":"Radiología","anestesia":"Anestesiología"};
 
